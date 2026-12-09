@@ -25,6 +25,7 @@ Steps for using VADR for MuV annotation:
  
 2. Clone the latest MuV VADR model library from this repository. <!-- (current release v1.0)<br/>-->
    `git clone git@github.com:greninger-lab/vadr-models-muv.git`<br/>
+   The model files (`muv.cm` and its index files) are stored with [Git LFS](https://git-lfs.com/), so install Git LFS before cloning (`git lfs install`). Without it, the clone contains small placeholder files instead of the models and VADR fails. Alternatively, download a tagged release archive from the Releases page, which includes the model files.<br/>
    <!--or download the current release from [here](https://github.com/greninger-lab/vadr-models-hpiv/releases/tag/v1.0).</br>-->
    Note the path to the directory name created plus the "muv"
    subdirectory (e.g. /path/to/vadr-models-muv/muv) as `<muv-models-dir-path>`
